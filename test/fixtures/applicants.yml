@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  gpa: 1.5
+  extracurriculars: MyString
+  major: MyString
+  email: MyString
+
+two:
+  name: MyString
+  gpa: 1.5
+  extracurriculars: MyString
+  major: MyString
+  email: MyString
