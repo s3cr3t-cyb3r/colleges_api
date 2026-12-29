@@ -1,7 +1,7 @@
 class CollegesController < ApplicationController
     # Read (Index)
     def index
-        colleges = College.All
+        colleges = College.all
 
         render json: colleges
     end
@@ -33,7 +33,7 @@ class CollegesController < ApplicationController
             render json: college, status: :created
         else
             # Sad Path
-            render json: { error: task.errors.full_messages }, status: :unprocessable_entity
+            render json: { error: college.errors.full_messages }, status: :unprocessable_entity
         end
     end
 
@@ -52,7 +52,7 @@ class CollegesController < ApplicationController
                 render json: college
             else
                 # Sad Path - Failed to Update
-                render json: { error: task.errors.full_messages }, status: :unprocessable_entity
+                render json: { error: college.errors.full_messages }, status: :unprocessable_entity
             end
         else
             # Sad Path
