@@ -25,7 +25,8 @@ class CollegesController < ApplicationController
             name: params[:name],
             acceptance_rate: params[:acceptance_rate],
             location: params[:location],
-            applied: params[:applied]
+            applied: params[:applied],
+            image_url: params[:image_url]
         )
 
         if college.save
@@ -46,7 +47,8 @@ class CollegesController < ApplicationController
                 name: params[:name] || college.name,
                 acceptance_rate: params[:acceptance_rate] || college.acceptance_rate,
                 location: params[:location] || college.location,
-                applied: params[:applied] || college.applied
+                applied: params[:applied] || college.applied,
+                image_url: params[:image_url] || college.image_url
             )
                 # Happy Path
                 render json: college
