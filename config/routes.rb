@@ -2,6 +2,6 @@ Rails.application.routes.draw do
   get "/colleges" => "colleges#index"
   get "/colleges/:id" => "colleges#show"
   post "/colleges" => "colleges#create"
-  put "/colleges/:id" => "colleges#update"
+  patch "/colleges/:id" => "colleges#update"
   delete "/colleges/:id" => "colleges#destroy"
 end
